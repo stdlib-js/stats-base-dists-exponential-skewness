@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-31)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`059b6df`](https://github.com/stdlib-js/stdlib/commit/059b6dfcdf7c6c928b8fec1fc75a1a4133fd28b3) - **refactor:** use `constants/float64/nan` in `stats/base/dists/exponential/skewness` [(#18088)](https://github.com/stdlib-js/stdlib/pull/18088) _(by Devansh Patel)_
 -   [`6329863`](https://github.com/stdlib-js/stdlib/commit/63298635a23d39cb73caaffb17c102ccd446b894) - **test:** migrate `stats/base/dists/exponential/skewness` to ULP-based assertions [(#15991)](https://github.com/stdlib-js/stdlib/pull/15991) _(by Philipp Burckhardt)_
 -   [`5cc3f4f`](https://github.com/stdlib-js/stdlib/commit/5cc3f4f8aad580d87fe6ae2ed41271e4791cca70) - **bench:** refactor to use string interpolation in `stats/base/dists/exponential` [(#10346)](https://github.com/stdlib-js/stdlib/pull/10346) _(by Vishal Gaikwad)_
 -   [`88c63b2`](https://github.com/stdlib-js/stdlib/commit/88c63b2692cdefa8caa7b42906478865bedd0521) - **bench:** update random value generation for `stats/base/dists/exponential` [(#10330)](https://github.com/stdlib-js/stdlib/pull/10330) _(by Siddhartha Mondal, Philipp Burckhardt)_
@@ -27,8 +28,9 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
+-   Devansh Patel
 -   Philipp Burckhardt
 -   Siddhartha Mondal
 -   Vishal Gaikwad
